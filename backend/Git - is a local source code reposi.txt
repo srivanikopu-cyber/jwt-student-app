@@ -1,0 +1,47 @@
+Git - is a local source code repository
+GitHub - is a remote source code repository
+render - is a runtime engine for backend applications like node runtime environment/spring boot/python Django rest api/flask  etc.
+vercel -  is a react/angular/vue etc.
+
+setup git in project
+push the project into GitHub
+login into render and deploy our backend project
+login into vercel and deploy our frontend project
+
+
+setup git in our project
+-----------------------
+
+1.open GitHub.com in browser
+2.signin within your google account
+3.dashboard appears then
+4.click add or plus then click new repository
+5.create repository.
+
+
+\jwt-student-app
+steps in command prompt:
+
+1. git init
+2. git add.
+3. git config --global user.email "srivanikopu@gmail.com"
+4. git config --global user.name "srivanikopu"
+5. git commit -m "Initial commit"
+6. git branch -M main
+7. git remote -v
+8. If origin already exists, update it:
+   git remote set-url origin https://github.com/srivanikopu-cyber/jwt-student-app.git
+9. If origin does not exist, add it:
+  git remote add origin https://github.com/srivanikopu-cyber/jwt-student-app.git
+10. git push -u origin main
+
+
+
+
+deploying backend into render.com
+
+click start with free
+
+
+
+
